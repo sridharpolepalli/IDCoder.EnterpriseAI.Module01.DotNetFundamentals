@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Module 01 LearnPath viewer</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <p class="eyebrow">IDCoder Enterprise AI</p>
+    <h1>Module 01 — Modern C# and .NET Fundamentals</h1>
+    <p>Select a lesson, then choose a language tab. Only the selected language is shown.</p>
+  </header>
+  <main>
+    <nav id="lesson-nav" aria-label="Lessons"></nav>
+    <section>
+      <div class="tabs" role="tablist" aria-label="Programming language">
+        <button id="tab-dotnet" class="tab" role="tab" aria-selected="true" data-lang="dotnet">.NET (C#)</button>
+        <button id="tab-python" class="tab" role="tab" aria-selected="false" data-lang="python">Python</button>
+      </div>
+      <article id="lesson-body"></article>
+      <article id="language-body" role="tabpanel"></article>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

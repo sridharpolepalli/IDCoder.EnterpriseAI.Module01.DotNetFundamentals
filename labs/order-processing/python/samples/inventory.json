@@ -1,0 +1,4 @@
+[
+  { "sku": "SKU-TEA", "name": "Assam Tea 250g", "quantityOnHand": 10 },
+  { "sku": "SKU-MUG", "name": "Ceramic Mug", "quantityOnHand": 2 }
+]

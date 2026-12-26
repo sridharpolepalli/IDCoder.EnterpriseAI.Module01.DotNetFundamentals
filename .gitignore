@@ -1,0 +1,13 @@
+bin/
+obj/
+.vs/
+.idea/
+*.user
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+output/
+labs/**/output/
+labs/**/.venv/

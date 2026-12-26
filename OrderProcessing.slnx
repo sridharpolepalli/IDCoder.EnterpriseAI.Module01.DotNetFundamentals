@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/labs/" />
+  <Folder Name="/labs/order-processing/" />
+  <Folder Name="/labs/order-processing/dotnet/" />
+  <Folder Name="/labs/order-processing/dotnet/src/">
+    <Project Path="labs/order-processing/dotnet/src/OrderProcessing.Cli/OrderProcessing.Cli.csproj" />
+    <Project Path="labs/order-processing/dotnet/src/OrderProcessing/OrderProcessing.csproj" />
+  </Folder>
+  <Folder Name="/labs/order-processing/dotnet/tests/">
+    <Project Path="labs/order-processing/dotnet/tests/OrderProcessing.Tests/OrderProcessing.Tests.csproj" />
+  </Folder>
+</Solution>
